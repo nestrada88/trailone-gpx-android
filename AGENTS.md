@@ -4,7 +4,7 @@
 
 1. Read `APP_CONTEXT.md`, `APP_STATE.json` and the task-relevant files in `docs/`.
 2. Verify the current source revision and integrity against `governance/SOURCE_LOCK.json` using `python3 tools/verify-app-context.py`.
-3. Fetch the **current** `AGENTS.md`, `CONTEXT.md`, `STATE.json` and task-relevant approved artifacts from `nestrada88/trailone-brand-context`; do not rely on memory of the palette or accept approximate values.
+3. Fetch the **current** `docs/DECISIONS.md`, `docs/TRAILONE-BRAND-MANUAL-001-v*.md` and task-relevant approved artifacts from `nestrada88/trailone-brand-context`; do not rely on memory of the palette or accept approximate values.
 4. Fetch the relevant current files from `nestrada88/gpx-wpt-tag-revgeo` if the change touches GPX semantics, naming, numerical algorithms or output compatibility.
 5. Report the active baselines and any divergence (especially remote revisions or context/documentation staleness) before implementing changes. Do not silently treat updated upstream files as already adopted.
 
@@ -36,9 +36,9 @@
 - Before release, identify unverified accessibility, lifecycle/SAF, network-provider, signing and installation behavior.
 - New code or documentation is a candidate until reviewed; a commit or ZIP does not create approval.
 
-## Internal TrailONE 505 distribution target (owner-declared 2026-10-18)
+## Internal TrailOne505 distribution target (owner-declared 2026-10-18)
 
-- Do **not** propose a Play Store, mass-market, public beta, AAB publication, cloud onboarding or compatibility matrix as a prerequisite. The current product is for **internal TrailONE 505 use**, primarily on Xiaomi Redmi Note 13 Pro+ 5G `23090RA98G`, owner-reported Android 16/API 36/HyperOS 3.
+- Do **not** propose a Play Store, mass-market, public beta, AAB publication, cloud onboarding or compatibility matrix as a prerequisite. The current product is for **internal TrailOne505 use**, primarily on Xiaomi Redmi Note 13 Pro+ 5G `23090RA98G`, owner-reported Android 16/API 36/HyperOS 3.
 - Treat `governance/DEVICE_PROFILE.json` as an **owner-reported working profile** until confirmed with physical-device ADB properties. `arm64-v8a` is expected, not yet verified. Never conflate 12 GB virtual RAM with physical RAM.
 - Native Android Views are the existing UI implementation; device Compose compatibility is not authorization to migrate frameworks. GNSS hardware availability does not imply live tracking or need for GPS permissions.
 - Primary delivery is a locally built APK through authorized ADB. Preserve a stable signing certificate, do not ship keys, and report Advanced Protection installation diagnostics without weakening phone security by default.

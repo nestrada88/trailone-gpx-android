@@ -32,11 +32,11 @@
     },
     "brand_palette": {
       "repository": "nestrada88/trailone-brand-context",
-      "repository_main_commit_observed": "247863bf557bd422ed20c0b972209a8f9b7b2e60",
+      "repository_main_commit_observed": "c6c6d30de6f9013831cf56bc26078c0ac095606f",
       "path": "brand/visual-identity/color/trailone.palette.json",
       "version": "1.0.0",
       "status": "APPROVED_UNSIGNED",
-      "sha256": "092f71bb78c05738e8189c181a0c97454269caedddd3d16794d7622fc94107e9"
+      "sha256": "9b146dca89cf77d107d7efe48c9cb786738c6fdf9fbd57f1a2f470b0e2d8e554"
     },
     "gpx_application_icon": {
       "identifier": "TRAILONE-GPX-APP-ICON-001",
@@ -100,7 +100,6 @@
     "Golden-file parity versus Python",
     "App launcher icon implementation and approval",
     "Brand UI component review",
-    "Reconcile stale brand STATE.json bootstrap declaration through the brand governance process",
     "Confirm exact handset/ABI/API with ADB",
     "Verify internal ADB installation while Advanced Protection active",
     "Create/retain stable private APK signing identity for updates",
@@ -111,7 +110,7 @@
   "github_updated": false,
   "brand_repository_updated": false,
   "product_scope": {
-    "audience": "Internal TrailONE 505",
+    "audience": "Internal TrailOne505",
     "mass_release": false,
     "single_primary_device": true,
     "primary_device_profile": "governance/DEVICE_PROFILE.json",

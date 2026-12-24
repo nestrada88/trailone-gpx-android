@@ -111,5 +111,17 @@ fun main() {
         val mid = GpxEngine.generateWaypoints(analysis,"HIK",1).first { it.name == "HIK_KM001" }
         check(mid.point.elevation == null)
     }
+
+    verify("replaced metadata uses the brand name and never claims a copyright") {
+        val body = "<trk><trkseg>${trkpt(0.0,0.0)}${trkpt(0.0,0.001)}</trkseg></trk>"
+        fun export(meta: String): String {
+            val a = GpxEngine.analyze(gpx(body, meta))
+            return String(GpxEngine.enrich(a, GpxEngine.generateWaypoints(a,"HIK",1), GpxEngine.MetadataMode.TRAILONE_LEGACY).output)
+        }
+        val without = export("")
+        check("<name>TrailOne</name>" in without && "Trail One" !in without && "Solo Hiking" !in without)
+        check("<copyright" !in without)
+        check("author=\"Ana\"" in export("<metadata><copyright author=\"Ana\"><year>2025</year></copyright></metadata>"))
+    }
     println("ENGINE REGRESSION RESULT: $passed/$passed passed")
 }

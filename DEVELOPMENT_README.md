@@ -1,7 +1,7 @@
 # TrailOne GPX — Internal Android Development Context
 
 **Working context version:** `0.1.1` (2026-10-18)  
-**Purpose:** Native Android GPX waypoint enrichment used internally by TrailONE 505.  
+**Purpose:** Native Android GPX waypoint enrichment used internally by TrailOne505.  
 **Target:** Owner-reported Xiaomi Redmi Note 13 Pro+ 5G (`23090RA98G`), Android 16/API 36/HyperOS 3.
 
 This is a documentation-only update of v0.1.0. The **original Android source, build files, Kotlin GPX engine, guided UX contract and authoritative brand assets remain unchanged**. App build/device testing remains pending.

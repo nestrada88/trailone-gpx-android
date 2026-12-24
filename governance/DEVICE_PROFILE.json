@@ -2,11 +2,11 @@
   "schema_version": "1.0.0",
   "profile_id": "TRAILONE505-ANDROID-PRIMARY-DEVICE",
   "profile_version": "0.1.0",
-  "scope": "Internal deployment and device-targeted QA for TrailONE 505",
+  "scope": "Internal deployment and device-targeted QA for TrailOne505",
   "record_status": "OWNER_REPORTED_NOT_INDEPENDENTLY_VERIFIED",
   "recorded_at": "2026-10-18",
   "distribution": {
-    "audience": "Internal TrailONE 505 use",
+    "audience": "Internal TrailOne505 use",
     "public_store_release_planned": false,
     "mass_distribution_planned": false,
     "primary_delivery_format": "APK",
