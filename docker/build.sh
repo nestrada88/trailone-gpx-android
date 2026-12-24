@@ -34,7 +34,7 @@ if [[ ! -s "$KEY" ]]; then
         -keystore /signing/trailone-internal-debug.keystore \
         -storepass android -keypass android -alias androiddebugkey \
         -keyalg RSA -keysize 2048 -validity 10000 \
-        -dname 'CN=TrailONE 505 Internal Debug,O=TrailONE 505,C=NI'
+        -dname 'CN=TrailOne505 Internal Debug,O=TrailOne505,C=NI'
     chmod 600 "$KEY"
 fi
 
