@@ -14,7 +14,7 @@ A standalone Android application that ports the waypoint-enrichment workflow fro
 - Select AUTO / WGS84 geodesic / haversine distances.
 - Produce ordered named semantic markers `TH`, `TE`, `LE`, `HE`, `MP`, and integer kilometer markers `KM001`..`KM999` at 1–100 km intervals.
 - Reverse geocode optional waypoint descriptions through HTTPS Nominatim-compatible provider, with retries and local persistent cache.
-- Preserve source metadata, routes, tracks and original waypoints by default; optionally replace attribution with legacy Trail One metadata.
+- Preserve source metadata, routes, tracks and original waypoints by default; optionally replace attribution with TrailOne metadata (a source copyright is kept, and none is added).
 - Export a GPX 1.1 document using Android's system save picker, not replacing the imported file.
 
 The app UI uses **Android framework Views** written in Kotlin: no Jetpack Compose, AndroidX Activity or coroutines dependencies are needed. This reduces unnecessary Gradle/Kotlin plugin conflicts for a small processing app. The computational core remains separate and Android-independent.
@@ -62,7 +62,7 @@ Local Kotlin-only regression tests need the `kotlinc` command and a JDK:
 bash tools/test-core.sh
 ```
 
-Six regression cases validate GPX import/export, metadata preservation, waypoint markers, WGS84 distance, segment gaps, input rejection, and missing-elevation semantics. Additional JUnit tests are in `app/src/test`. Docker runs them before assembling the APK.
+Seven regression cases validate GPX import/export, metadata preservation, waypoint markers, WGS84 distance, segment gaps, input rejection, and missing-elevation semantics. Additional JUnit tests are in `app/src/test`. Docker runs them before assembling the APK.
 
 See [PARITY.md](PARITY.md) for deviations from Python (no GPX 1.0 conversion, different geodesic algorithm and metadata-preservation default).
 
@@ -80,3 +80,7 @@ tools/test-core.sh
 BUILD_AND_VALIDATION.md
 PARITY.md
 ```
+
+## License
+
+The code is under the [MIT License](LICENSE). The license does not cover the TrailOne names, logos and icons, including `app/src/main/res/mipmap-nodpi/ic_launcher.png`; see [NOTICE](NOTICE).

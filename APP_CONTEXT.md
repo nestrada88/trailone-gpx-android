@@ -1,14 +1,14 @@
-# TrailOne GPX — Development Context (Internal TrailONE 505)
+# TrailOne GPX — Development Context (Internal TrailOne505)
 
 **Context ID:** `TRAILONE-GPX-ANDROID-DEVCTX`  
 **Context version:** `0.1.1` (`WORKING_CONTEXT_NOT_RELEASE`)  
 **Date:** 2026-10-18  
-**Product scope:** Internal utility for TrailONE 505; **not intended for mass-market release**  
+**Product scope:** Internal utility for TrailOne505; **not intended for mass-market release**  
 **Target hardware:** Xiaomi Redmi Note 13 Pro+ 5G, model `23090RA98G`, owner-reported Android 16 / HyperOS 3.
 
 ## 1. Product and deployment definition
 
-TrailOne GPX is an offline-first native Kotlin Android utility used **internally by TrailONE 505** for validating imported GPX tracks, generating semantic/distance-based waypoints, reviewing generated data and exporting a new GPX 1.1 document. The application is not a public consumer product. Its reference functional behavior originates from `nestrada88/gpx-wpt-tag-revgeo`.
+TrailOne GPX is an offline-first native Kotlin Android utility used **internally by TrailOne505** for validating imported GPX tracks, generating semantic/distance-based waypoints, reviewing generated data and exporting a new GPX 1.1 document. The application is not a public consumer product. Its reference functional behavior originates from `nestrada88/gpx-wpt-tag-revgeo`.
 
 **Deployment constraint:** one known Android 16 phone is the primary acceptance target. APK installation and iterative update through authorized **ADB** is the intended workflow. Google Play publication, store listing, AAB production, marketing onboarding, analytics SDKs, multi-device compatibility certification and consumer account flows are **out of scope** unless explicitly requested. This does not remove requirements for correctness, integrity, usability, security, or regression tests.
 
@@ -18,9 +18,9 @@ The app is **not** live GPS navigation, GPS recording, terrain mapping, route pl
 
 | Concern | Baseline | Authority / status |
 |---|---|---|
-| Intended user and distribution | Internal TrailONE 505, one primary device, APK/ADB | Owner-reported product constraint in this conversation |
+| Intended user and distribution | Internal TrailOne505, one primary device, APK/ADB | Owner-reported product constraint in this conversation |
 | Guided operation | Import → Configure → Generate → Review → Export | **Owner-approved** UX implementation baseline |
-| Brand visual assets | `nestrada88/trailone-brand-context` at observed `247863bf557bd422ed20c0b972209a8f9b7b2e60` | Canonical palette v1.0.0 **approved unsigned**; no silent changes |
+| Brand visual assets | `nestrada88/trailone-brand-context` at observed `c6c6d30de6f9013831cf56bc26078c0ac095606f` | Canonical palette v1.0.0 **approved unsigned**; no silent changes |
 | Python behavior reference | `nestrada88/gpx-wpt-tag-revgeo` at observed `caa6e1644687e60a9e3598c527189227db0ec4ae` | Behavioral reference, not proof of Kotlin parity |
 | Native Kotlin implementation | `TrailOneGPXAndroid-Five-Stage-Guided-v1.0.0-implementation.zip` | Source candidate; Android APK build still unverified |
 | Trail-cover spec | Trail-cover production manifest | Approved only within its own cover-render scope, not app UX |

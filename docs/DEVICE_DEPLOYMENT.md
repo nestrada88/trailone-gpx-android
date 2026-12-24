@@ -1,6 +1,6 @@
 # TrailOne GPX — Primary device and internal deployment
 
-**Working context:** v0.1.1, 2026-10-18. Internal TrailONE 505, **one primary supported test device**.
+**Working context:** v0.1.1, 2026-10-18. Internal TrailOne505, **one primary supported test device**.
 
 ## Target information
 

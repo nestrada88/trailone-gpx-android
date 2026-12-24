@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.7
-# One-device internal TrailONE 505 build. Uses existing application Gradle versions.
+# One-device internal TrailOne505 build. Uses existing application Gradle versions.
 # The base-image digest is from the exact Gradle image used in the prior Docker build.
 FROM gradle:8.13-jdk17-noble@sha256:ec973fb6579488ecba8cd24f4728cd819eda45d6b26f7f44a81682e1c034898f AS builder
 

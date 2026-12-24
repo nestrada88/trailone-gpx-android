@@ -30,4 +30,4 @@ If a saved chat summary, context JSON, local implementation, upstream Python pro
 
 ## Device-specific scope amendment v0.1.1
 
-The owner clarified an internal TrailONE 505-only application and an exact primary Redmi handset. This version changes development documentation and QA/deployment scope only. Previous source integrity hashes, approved UX and brand assets remain unchanged. Device hardware data is owner-reported and requires later ADB confirmation. No public-distribution workflow is implied.
+The owner clarified an internal TrailOne505-only application and an exact primary Redmi handset. This version changes development documentation and QA/deployment scope only. Previous source integrity hashes, approved UX and brand assets remain unchanged. Device hardware data is owner-reported and requires later ADB confirmation. No public-distribution workflow is implied.

@@ -7,7 +7,7 @@
   },
   "source_tree_sha256": {
     ".dockerignore": "c632f60a3bf755dadbda1131a90efc179a07af339a95e9fad22f5b9f544156dd",
-    ".gitignore": "5e6bf2da3fad7a750065371cd080ff6986acc92daa8796b95f0330a1f8936f09",
+    ".gitignore": "b2e21087eb81a8c1d1110dee940de247d72b7ed137806a8aaf342af826db9ca7",
     "ANDROID_COMPILER_FIX.md": "6e4032e4c99ac5c2c95047255b84a005d82e9f4128a5d38e0e45016b22ff1de7",
     "BUILD_AND_VALIDATION.md": "36e0e7b9d9bedb91288fb19f8c094843ae70af31b2c5375f7cbb59fec162a767",
     "Dockerfile.android": "a596b5912f9c3f3b12c70f541b7e1345855506cfba1d8b3f5bad922f761d5bb8",
@@ -15,26 +15,27 @@
     "GUIDED_IMPLEMENTATION.md": "1c8c1083852ddefb1e90190a78f819564e51db44a448d611aadc80b72e42d388",
     "LICENSE": "0eeb83460cef4b7d5344b1f3725716d33b87f2d1949be01e37355d8dada7a6b0",
     "PARITY.md": "f61033be3461fe97e0c4f5ce7d2f6d5f46d432e5c67a89daab2721e42b31e204",
-    "README.md": "6ed101b2be716189c355c6d9b34b7f345fc4459276653dbe427f13f33bce4810",
+    "README.md": "b5659a3a000293f76750a8360bb04790e076cc6ededab3a7db326c9e551c6696",
     "SDK_BUILD_FIX.md": "bd2d51038b9a21ba0a1d169ace3e41863087c9801f7821bf088fc025c6ce1dfb",
     "app/build.gradle.kts": "cbc56973457ed27510bb154ea04a3bc8f53c371e023a01e60b0655957be6f278",
     "app/src/main/AndroidManifest.xml": "f65df869012392e6c98a6ebffca8fdae1665a32b396f0b579a2bc0121df6a72a",
-    "app/src/main/java/com/trailone/gpx/core/GpxEngine.kt": "ecceffd8d0d976f6da4f7fbf9c50c475ffd40e9119ec6f7a39b89532241d347d",
+    "app/src/main/java/com/trailone/gpx/core/GpxEngine.kt": "3263dd98ff8e79c75978a7ef7e8cc0b914514784fe9f90a1e460d822023c03a3",
     "app/src/main/java/com/trailone/gpx/network/NominatimGeocoder.kt": "7fd4380e33e0eefd1bfb866d8c927a8d29fa4bd577a62c1296ec366409b58996",
     "app/src/main/java/com/trailone/gpx/ui/GuidedSession.kt": "bfdf6b18ce2c6b6528f09c4d36bdb14a0904a9b799331b4a03d4b00bac0a3bbb",
     "app/src/main/java/com/trailone/gpx/ui/MainActivity.kt": "ff8bd95fc3b7dbf6639ebb2a0af7155a36e61b270fde764face43cc1d11f9076",
-    "app/src/test/java/com/trailone/gpx/core/GpxEngineTest.kt": "44cab407b2a93c4306c714e5938f832cb603d13e97d0de393a640bc8bf9b3bf9",
+    "app/src/test/java/com/trailone/gpx/core/GpxEngineTest.kt": "0da9493c5732427c9ec6d1e9f56ce667ef8bc2bc91be7128b72c7447b0b76656",
     "app/src/test/java/com/trailone/gpx/ui/GuidedSessionTest.kt": "3dbec7ce594d90218aca4b0e5e3f6e8cf395e04192f8b795b7fccea1da75924c",
     "build.gradle.kts": "e38fe7a7de5f62e1990d3886ddc74919de21d8f1ac8da3639b673a8d5c9519ed",
     "gradle.properties": "4d4c82226865844bdc85391d907a383da4a35d3a3f5348985d5ec3997ab932fe",
     "settings.gradle.kts": "3cc6ec1fccb1277015c51a3d4d2249c75cf659666039c4fffd381fd5a0cc56a9",
-    "tools/EngineSmoke.kt": "eef441116b2b13b7898d81f2e01abfbb7e04a5f81d050966d4af247b27e97567",
+    "tools/EngineSmoke.kt": "08cee9147ad1ad061654f89cb6d3d12346d7050bd5694506bf6946625d8c9c13",
     "tools/GuidedSessionSmoke.kt": "c7a2f9d014f6921591046d3ffad2e971a662f8c6b3f9c309caf79401418f2f41",
     "tools/bootstrap-wrapper.sh": "2c852c0401429b398859970d3e77832a12280506a5c1223530b5f48d16cf39af",
     "tools/build-apk-docker.sh": "3f508b079f2547f71ed2d9e81d640e9deb1a9663e6ba5ae0886606e8f8c8016a",
     "tools/test-core.sh": "d64afa7105a76f3ec5e0f52770b1a6c78a84803d52cfd90806f45ade82e70312",
     "tools/test-guided.sh": "326f80b58aa4b7293a87c9ab0a654b1a7da8a9dace0ebf762e9422aaeb6daaa3",
-    "app/src/main/res/mipmap-nodpi/ic_launcher.png": "be19ff29cc63cf4e3615fb9613668334f086cb9a2d879a4bc004eaeefad7be38"
+    "app/src/main/res/mipmap-nodpi/ic_launcher.png": "be19ff29cc63cf4e3615fb9613668334f086cb9a2d879a4bc004eaeefad7be38",
+    "NOTICE": "f8a07d24d62ae984a00c70c098888710073278772e713f05cdc114e2edaa26fd"
   },
   "remote_references_observed_2026_10_18": {
     "brand_main_commit": "247863bf557bd422ed20c0b972209a8f9b7b2e60",
@@ -42,7 +43,7 @@
   },
   "approved_brand_palette": {
     "path": "brand/visual-identity/color/trailone.palette.json",
-    "sha256": "092f71bb78c05738e8189c181a0c97454269caedddd3d16794d7622fc94107e9",
+    "sha256": "9b146dca89cf77d107d7efe48c9cb786738c6fdf9fbd57f1a2f470b0e2d8e554",
     "version": "1.0.0"
   },
   "approved_brand_source_image_T1001": {
@@ -60,6 +61,41 @@
       "after": "setText(value)",
       "evidence": "docker-build-20261018T163937Z.log",
       "scope": "UI helper only; no GPX engine or build toolchain changes"
+    },
+    {
+      "path": ".gitignore",
+      "type": "BRAND_ALIGNMENT_2026_12_24",
+      "old_sha256": "5e6bf2da3fad7a750065371cd080ff6986acc92daa8796b95f0330a1f8936f09",
+      "new_sha256": "b2e21087eb81a8c1d1110dee940de247d72b7ed137806a8aaf342af826db9ca7",
+      "scope": "TrailOne name, no added copyright, artwork license exclusion; no distance, marker or toolchain change"
+    },
+    {
+      "path": "README.md",
+      "type": "BRAND_ALIGNMENT_2026_12_24",
+      "old_sha256": "6ed101b2be716189c355c6d9b34b7f345fc4459276653dbe427f13f33bce4810",
+      "new_sha256": "b5659a3a000293f76750a8360bb04790e076cc6ededab3a7db326c9e551c6696",
+      "scope": "TrailOne name, no added copyright, artwork license exclusion; no distance, marker or toolchain change"
+    },
+    {
+      "path": "app/src/main/java/com/trailone/gpx/core/GpxEngine.kt",
+      "type": "BRAND_ALIGNMENT_2026_12_24",
+      "old_sha256": "ecceffd8d0d976f6da4f7fbf9c50c475ffd40e9119ec6f7a39b89532241d347d",
+      "new_sha256": "3263dd98ff8e79c75978a7ef7e8cc0b914514784fe9f90a1e460d822023c03a3",
+      "scope": "TrailOne name, no added copyright, artwork license exclusion; no distance, marker or toolchain change"
+    },
+    {
+      "path": "app/src/test/java/com/trailone/gpx/core/GpxEngineTest.kt",
+      "type": "BRAND_ALIGNMENT_2026_12_24",
+      "old_sha256": "44cab407b2a93c4306c714e5938f832cb603d13e97d0de393a640bc8bf9b3bf9",
+      "new_sha256": "0da9493c5732427c9ec6d1e9f56ce667ef8bc2bc91be7128b72c7447b0b76656",
+      "scope": "TrailOne name, no added copyright, artwork license exclusion; no distance, marker or toolchain change"
+    },
+    {
+      "path": "tools/EngineSmoke.kt",
+      "type": "BRAND_ALIGNMENT_2026_12_24",
+      "old_sha256": "eef441116b2b13b7898d81f2e01abfbb7e04a5f81d050966d4af247b27e97567",
+      "new_sha256": "08cee9147ad1ad061654f89cb6d3d12346d7050bd5694506bf6946625d8c9c13",
+      "scope": "TrailOne name, no added copyright, artwork license exclusion; no distance, marker or toolchain change"
     }
   ]
 }

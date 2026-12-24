@@ -1,4 +1,4 @@
-# TrailONE 505 — Android Docker build environment
+# TrailOne505 — Android Docker build environment
 
 **Status:** proposed local build environment, not a verified compiled APK or public release. This directory was added without altering the approved five-stage UI source, existing GPX engine, Gradle configuration, brand resources, or original Dockerfile. Do not update source-lock SHA values for this addition.
 

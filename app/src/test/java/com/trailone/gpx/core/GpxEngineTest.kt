@@ -64,4 +64,19 @@ class GpxEngineTest {
             <trk><trkseg>${pt(0.0, 0.0)}${pt(0.0, 0.001)}</trkseg></trk></gpx>"""
         assertThrows(Exception::class.java) { GpxEngine.analyze(source.toByteArray()) }
     }
+
+    @Test fun `replaced metadata uses the brand name and never claims a copyright`() {
+        val body = "<trk><trkseg>${pt(0.0, 0.0)}${pt(0.0, 0.001)}</trkseg></trk>"
+        fun export(meta: String): String {
+            val a = GpxEngine.analyze(track(body, meta))
+            return String(GpxEngine.enrich(a, GpxEngine.generateWaypoints(a, "HIK", 1), GpxEngine.MetadataMode.TRAILONE_LEGACY).output)
+        }
+        val without = export("")
+        assertTrue(without.contains("<name>TrailOne</name>"))
+        assertFalse(without.contains("Trail One") || without.contains("Solo Hiking"))
+        assertFalse(without.contains("<copyright"))
+        val with = export("<metadata><copyright author=\"Ana\"><year>2025</year></copyright></metadata>")
+        assertTrue(Regex("<copyright author=\"Ana\">\\s*<year>2025</year>").containsMatchIn(with))
+        assertTrue(with.indexOf("</author>") < with.indexOf("<copyright") && with.indexOf("</copyright>") < with.indexOf("<time>"))
+    }
 }
